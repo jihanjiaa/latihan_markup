@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Latihan Markup</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="bjqs.css"> 
+
+    <script src="https://code.jquery.com/jquery-1.6.2.min.js"></script>
+    <script src="basic-jquery-slider.js"></script>
+    
+</head>
+<body>
+    
+        <div id="wrapper">
+            
+            <div id="header">
+                <img src="logo.jpeg" alt="logo" id="logo">
+                <ul id="menu-utama">
+                    <li><a href="#">Home</a></li>
+                    <li><a href="#">Tutorial</a></li>
+                    <li><a href="#">Video</a></li>
+                </ul>
+
+                <form id="search">
+                    <input type="text" name="search" placeholder="Search...">
+                </form>
+            </div>
+            <div id="slideshow">
+                <ul class="bjqs">
+                    <li><img src="atas.jpeg" title="Finally Found You Series"></li>
+                    
+                </ul>
+            </div>
+    
+            <div id="daftar-artikel">
+              
+                <div class="artikel">
+                    <img src="micellar water.jpeg" alt="ffy">
+                    <h1>Oecan Blue Dual Phese Micellar Water</h1>
+                    <b>Okt 04, 2025</b> | <b>sold : 10Rb+</b>
+                    <p>Ocean Blue Pea Dual Phase Micellar Water pembersih wajah dual-phase yang sangat efektif mengangkat kotoran, minyak, dan makeup waterproof (maskara, lip tint, base makeup) tanpa rasa berminyak</p>
+                    <a href="#" class="btn-read">Buy Now</a>
+                </div>
+    
+                <div class="artikel">
+                    <img src="rice.jpeg" alt="rice">
+
+                    <h1>Rice + Bright & Glow</h1>
+                    <b>nov 30, 2024</b> | <b>sold : 10RB+</b>
+                    <p>Rice + Bright & Glow mencerahkan, meratakan warna kulit, dan memberikan efek glowing</p>
+                    <a href="#" class="btn-read">Buy Now</a>
+                
+                </div>
+                <div class="artikel">
+                    <img src="moist.jpeg" alt="moist">
+                    <h1>Soy Bright Moisturizer</h1>
+                    <b>Feb 17, 2025</b> | >sold : 10RB+</b>
+                    <p>mencerahkan, melembapkan, dan merawat skin barrier, sekaligus bertindak sebagai primer makeup untuk hasil glowing</p>
+                    <a href="#" class="btn-read">Buy Now</a>
+                </div>
+            </div>
+
+    
+            <div id="sidebar">
+                <h2>Siapa Kita?</h2>
+                <p>Blue Theory Skincare adalah platform informasi yang berfokus pada edukasi perawatan kulit dengan pendekatan yang lebih modern dan terpercaya</p>
+                
+                <h2>Artikel berdasarkan kategori</h2>
+                <ul>
+                    <li><a href="#">HTML dan CSS</a></li>
+                    <li><a href="#">Javascript</a></li>
+                    <li><a href="#">Photoshop</a></li>
+                    <li><a href="#">Inspirasi</a></li>
+                    <li><a href="#">Berita</a></li>
+                    <li><a href="#">Off Topic</a></li>
+                </ul>
+            </div>
+    
+            <div id="footer">
+                <p>2025-2026 Blue.Theory Skincare, By.jihanjiaa_</p>
+            </div>
+    
+        </div> 
+        <script>
+            $(document).ready(function(){
+                $('#slideshow').bjqs({
+                    'width' : 720,
+                    'height' : 238,
+                    'showMarkers' : true,
+                    'showControls' : true
+                });
+            });
+        </script>
+    </body>
+    </html>
